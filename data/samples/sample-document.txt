@@ -1,0 +1,6 @@
+MediaVault Sample Document
+
+This fictional document demonstrates a complete object-storage round trip
+using the MinIO Python SDK.
+
+It contains no private or production data.
