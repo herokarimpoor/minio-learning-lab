@@ -1,0 +1,39 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Python test and coverage files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Runtime data
+data/uploads/*
+data/downloads/*
+data/backups/*
+
+# Preserve directory structure
+!data/uploads/.gitkeep
+!data/downloads/.gitkeep
+!data/backups/.gitkeep
+
+# Logs, backups and temporary files
+*.log
+*.tmp
+*.backup
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
