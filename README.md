@@ -41,3 +41,32 @@ minio-learning-lab/
 ├── docker-compose.yml
 ├── requirements.txt
 └── README.md
+
+
+python - <<'PY'
+from pathlib import Path
+
+path = Path("README.md")
+content = path.read_text(encoding="utf-8")
+
+marker = "## Completed lessons"
+
+section = """
+## Completed lessons
+
+1. Object storage fundamentals
+2. MinIO Client operations
+3. MinIO Python SDK
+4. Presigned URLs
+5. Object versioning
+6. Lifecycle management
+7. Users and access policies
+8. Backup, restore and Docker-volume persistence
+9. FastAPI MinIO file service
+
+## Quick start
+
+Start MinIO:
+
+```bash
+docker compose up -d
